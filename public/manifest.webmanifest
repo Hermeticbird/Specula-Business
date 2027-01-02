@@ -1,0 +1,28 @@
+
+{
+  "id": "/",
+  "name": "SPECULA BUSINESS",
+  "short_name": "SPECULA",
+  "description": "Gestión empresarial, administración y operaciones técnicas.",
+  "lang": "es-ES",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#111315",
+  "background_color": "#111315",
+  "icons": [
+    {
+      "src": "/icon-192.webp",
+      "sizes": "192x192",
+      "type": "image/webp",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}
